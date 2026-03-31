@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chrome": {
+      "command": "bash",
+      "args": [
+        "/path/to/chrome-mcp-proxy/chrome-mcp-proxy.sh",
+        "9401",
+        "9222"
+      ]
+    }
+  }
+}

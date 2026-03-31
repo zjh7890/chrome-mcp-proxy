@@ -1,0 +1,25 @@
+{
+  "name": "chrome-mcp-proxy",
+  "version": "1.0.0",
+  "description": "CDP proxy for Chrome DevTools MCP — persistent connection, multi-agent isolation, anti-focus-stealing",
+  "type": "module",
+  "main": "cdp-proxy.mjs",
+  "scripts": {
+    "start": "node cdp-proxy.mjs",
+    "proxy": "bash chrome-mcp-proxy.sh"
+  },
+  "dependencies": {
+    "ws": "^8.0.0"
+  },
+  "keywords": [
+    "chrome",
+    "devtools",
+    "mcp",
+    "cdp",
+    "proxy",
+    "claude-code",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "author": "William Wang"
+}
